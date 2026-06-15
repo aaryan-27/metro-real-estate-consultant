@@ -5,28 +5,28 @@
 // ─────────────────────────────────────────────────────────────
 
 export const SITE = {
-  name: "CHAIRMAN PROPERTIES",
-  legalName: "CHAIRMAN PROPERTIES | Property Dealer | Real Estate Consultant Gurugram",
+  name: "Metro Real estate Consultant",
+  legalName: "Metro Real estate Consultant | Property Dealer | Real Estate Consultant Gurugram",
   tagline: "Your Trusted Partner for Real Estate Investments in Gurgaon",
   description:
-    "CHAIRMAN PROPERTIES is the trusted property dealer and real estate consultant for Gurugram, New Gurgaon, Dwarka Expressway & Delhi NCR. Explore luxury apartments, commercial spaces, SCO plots and high-growth investment opportunities with expert guidance.",
+    "Metro Real estate Consultant is the trusted property dealer and real estate consultant for Gurugram, New Gurgaon, Dwarka Expressway & Delhi NCR. Explore luxury apartments, commercial spaces, SCO plots and high-growth investment opportunities with expert guidance.",
   url: "https://www.shreeshyamestate.in",
-  phone: "+91 99921 35647",
-  phoneRaw: "919992135647",
-  whatsapp: "919992135647",
+  phone: "+91 98734 29797",
+  phoneRaw: "919873429797",
+  whatsapp: "919873429797",
   email: "info@shreeshyamestate.in",
-  mapsUrl: "https://www.google.com/maps/search/?api=1&query=CHAIRMAN%20PROPERTIES&query_place_id=ChIJvTi-wgInDTkRDM3rhKHsfmc",
+  mapsUrl: "https://www.google.com/maps/search/?api=1&query=Metro%20Real%20estate%20Consultant&query_place_id=ChIJFV71W-QlDTkRWp91RP8Wfyc",
   mapsEmbed:
-    "https://www.google.com/maps/embed/v1/place?key=AIzaSyD-9tSrke72PouQMnMX-a7eZSW0jkFMBWY&q=place_id:ChIJvTi-wgInDTkRDM3rhKHsfmc",
+    "https://www.google.com/maps/embed/v1/place?key=AIzaSyD-9tSrke72PouQMnMX-a7eZSW0jkFMBWY&q=place_id:ChIJFV71W-QlDTkRWp91RP8Wfyc",
   // Approximate — verify against your Google Business Profile pin.
   geo: { lat: 28.3970, lng: 76.9698 },
   address: {
-    street: "shop-7, Harchandpur bus stand, plot-47, Sohna-Ballabgarh Rd",
+    street: "Office no-1, adjacent to Signature infinity Mall",
     locality: "Sohna",
     region: "Haryana",
     postalCode: "122103",
     country: "IN",
-    full: "shop-7, Harchandpur bus stand, plot-47, Sohna-Ballabgarh Rd, Sohna, Haryana 122103, India",
+    full: "Office no-1, adjacent to Signature infinity Mall, Sohna, Haryana 122103, India",
   },
   hours: "Mon–Sun · 9:30 AM – 8:00 PM",
   founded: "2008",
@@ -94,7 +94,7 @@ export const NAV_LINKS = [
 export function waLink(message?: string) {
   const text = encodeURIComponent(
     message ??
-      "Hi CHAIRMAN PROPERTIES, I'd like to know more about investment opportunities in Gurgaon."
+      "Hi Metro Real estate Consultant, I'd like to know more about investment opportunities in Gurgaon."
   );
   return `https://wa.me/${SITE.whatsapp}?text=${text}`;
 }
